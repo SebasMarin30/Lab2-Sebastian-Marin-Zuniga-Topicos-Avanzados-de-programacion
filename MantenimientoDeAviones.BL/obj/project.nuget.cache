@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Db0riYCfspw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sebas\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.3\\microsoft.extensions.caching.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\sebas\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.3\\microsoft.extensions.primitives.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

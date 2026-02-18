@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

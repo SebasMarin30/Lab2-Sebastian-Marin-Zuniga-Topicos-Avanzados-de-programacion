@@ -1,0 +1,11 @@
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\bin\Debug\net10.0\MantenimientoDeAviones.Model.deps.json
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\bin\Debug\net10.0\MantenimientoDeAviones.Model.dll
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\bin\Debug\net10.0\MantenimientoDeAviones.Model.pdb
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.AssemblyInfoInputs.cache
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.AssemblyInfo.cs
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.csproj.CoreCompileInputs.cache
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.dll
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\refint\MantenimientoDeAviones.Model.dll
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\MantenimientoDeAviones.Model.pdb
+C:\Users\sebas\source\repos\MantenimientoDeAviones.SI\MantenimientoDeAviones.Model\obj\Debug\net10.0\ref\MantenimientoDeAviones.Model.dll

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MantenimientoDeAviones.BL/MantenimientoDeAviones.BL.csproj" />
+  <Project Path="MantenimientoDeAviones.DA/MantenimientoDeAviones.DA.csproj" />
+  <Project Path="MantenimientoDeAviones.Model/MantenimientoDeAviones.Model.csproj" />
+  <Project Path="MantenimientoDeAviones.SI/MantenimientoDeAviones.SI.csproj" />
+  <Project Path="MantenimientoDeAviones.UI/MantenimientoDeAviones.UI.csproj" Id="8f3f8a5b-0fd6-4239-bec5-57e843970b57" />
+</Solution>

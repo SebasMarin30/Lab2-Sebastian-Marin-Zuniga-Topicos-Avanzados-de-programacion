@@ -1,0 +1,152 @@
+[
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "Active",
+    "RelativePath": "api/ServicioDeAviones/Active",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "Agregue",
+    "RelativePath": "api/ServicioDeAviones/Agregue",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "avion",
+        "Type": "MantenimientoDeAviones.Model.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "DesActive",
+    "RelativePath": "api/ServicioDeAviones/DesActive",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "EditeElAvion",
+    "RelativePath": "api/ServicioDeAviones/EditeElAvion",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "avion",
+        "Type": "MantenimientoDeAviones.Model.Avion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "ObtengaElAvion",
+    "RelativePath": "api/ServicioDeAviones/ObtengaElAvion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MantenimientoDeAviones.Model.Avion",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "ObtengaLaLista",
+    "RelativePath": "api/ServicioDeAviones/ObtengaLaLista",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[MantenimientoDeAviones.Model.Avion, MantenimientoDeAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "ObtengaLaListaDeActivos",
+    "RelativePath": "api/ServicioDeAviones/ObtengaLaListaDeActivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[MantenimientoDeAviones.Model.Avion, MantenimientoDeAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "MantenimientoDeAviones.SI.Controllers.ServicioDeAvionesController",
+    "Method": "ObtengaLaListaDeInActivos",
+    "RelativePath": "api/ServicioDeAviones/ObtengaLaListaDeInActivos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[MantenimientoDeAviones.Model.Avion, MantenimientoDeAviones.Model, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

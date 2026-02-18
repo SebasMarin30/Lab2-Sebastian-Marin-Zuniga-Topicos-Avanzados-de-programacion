@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\activar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\activar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\inactivar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\inactivar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\detalles.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeaviones\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeavionesactivos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeavionesactivos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\views\\mantenimientodeavionesinactivos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\views\\mantenimientodeavionesinactivos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\controllers\\mantenimientodeavionesactivoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\controllers\\mantenimientodeavionesactivoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\controllers\\mantenimientodeavionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\controllers\\mantenimientodeavionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\controllers\\mantenimientodeavionesinactivoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\controllers\\mantenimientodeavionesinactivoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.ui\\servicioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F3F8A5B-0FD6-4239-BEC5-57E843970B57}|MantenimientoDeAviones.UI\\MantenimientoDeAviones.UI.csproj|solutionrelative:mantenimientodeaviones.ui\\servicioapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.bl\\administradordeaviones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|solutionrelative:mantenimientodeaviones.bl\\administradordeaviones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.bl\\iadministradordeaviones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|solutionrelative:mantenimientodeaviones.bl\\iadministradordeaviones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.si\\controllers\\serviciodeavionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|solutionrelative:mantenimientodeaviones.si\\controllers\\serviciodeavionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|solutionrelative:mantenimientodeaviones.si\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3231F0D2-CC9D-8390-6AD9-9FEC6BF767ED}|MantenimientoDeAviones.Model\\MantenimientoDeAviones.Model.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.model\\avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3231F0D2-CC9D-8390-6AD9-9FEC6BF767ED}|MantenimientoDeAviones.Model\\MantenimientoDeAviones.Model.csproj|solutionrelative:mantenimientodeaviones.model\\avion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F0D9E1-9996-7B6B-7DC8-730140D65FEA}|MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.da\\dbcontexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77F0D9E1-9996-7B6B-7DC8-730140D65FEA}|MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj|solutionrelative:mantenimientodeaviones.da\\dbcontexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.si\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|solutionrelative:mantenimientodeaviones.si\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.si\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|solutionrelative:mantenimientodeaviones.si\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.si\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD73EF35-905E-29CD-927F-403AEC02908A}|MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI.csproj|solutionrelative:mantenimientodeaviones.si\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3231F0D2-CC9D-8390-6AD9-9FEC6BF767ED}|MantenimientoDeAviones.Model\\MantenimientoDeAviones.Model.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.model\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3231F0D2-CC9D-8390-6AD9-9FEC6BF767ED}|MantenimientoDeAviones.Model\\MantenimientoDeAviones.Model.csproj|solutionrelative:mantenimientodeaviones.model\\estado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77F0D9E1-9996-7B6B-7DC8-730140D65FEA}|MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.da\\mantenimientodeaviones.da.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{77F0D9E1-9996-7B6B-7DC8-730140D65FEA}|MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj|solutionrelative:mantenimientodeaviones.da\\mantenimientodeaviones.da.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|c:\\users\\sebas\\source\\repos\\mantenimientodeaviones.si\\mantenimientodeaviones.bl\\mantenimientodeaviones.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F98A284B-9B6E-9544-4DE4-4AFD5AF7BBC2}|MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj|solutionrelative:mantenimientodeaviones.bl\\mantenimientodeaviones.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Index.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Index.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T02:22:02.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T00:39:21.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesActivos\\Index.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesActivos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesActivos\\Index.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesActivos\\Index.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADMAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T04:50:34.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Activar.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Activar.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Activar.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Activar.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Activar.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T05:17:45.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InActivar.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\InActivar.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\InActivar.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\InActivar.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\InActivar.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T04:14:45.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Editar.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Editar.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Editar.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T03:36:14.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Detalles.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Detalles.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Detalles.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Detalles.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Detalles.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T03:55:08.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Crear.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Crear.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAviones\\Crear.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T02:39:29.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesInActivos\\Index.cshtml",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesInActivos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesInActivos\\Index.cshtml",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Views\\MantenimientoDeAvionesInActivos\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-18T04:24:56.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MantenimientoDeAvionesActivosController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesActivosController.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesActivosController.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesActivosController.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesActivosController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:48:43.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MantenimientoDeAvionesInActivosController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesInActivosController.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesInActivosController.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesInActivosController.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesInActivosController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwCMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T04:22:13.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MantenimientoDeAvionesController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesController.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesController.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesController.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Controllers\\MantenimientoDeAvionesController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T02:06:15.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Program.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\Program.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T02:27:28.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServicioApi.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\ServicioApi.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.UI\\ServicioApi.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.UI\\ServicioApi.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.UI\\ServicioApi.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwFMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T01:41:09.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IAdministradorDeAviones.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\IAdministradorDeAviones.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.BL\\IAdministradorDeAviones.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\IAdministradorDeAviones.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.BL\\IAdministradorDeAviones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:22:13.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdministradorDeAviones.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\AdministradorDeAviones.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.BL\\AdministradorDeAviones.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\AdministradorDeAviones.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.BL\\AdministradorDeAviones.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:20:13.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ServicioDeAvionesController.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Controllers\\ServicioDeAvionesController.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.SI\\Controllers\\ServicioDeAvionesController.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Controllers\\ServicioDeAvionesController.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.SI\\Controllers\\ServicioDeAvionesController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:24:52.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.SI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "MantenimientoDeAviones.SI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T02:02:52.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DBContexto.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.DA\\DBContexto.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.DA\\DBContexto.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.DA\\DBContexto.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.DA\\DBContexto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:23:10.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Avion.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.Model\\Avion.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.Model\\Avion.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.Model\\Avion.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.Model\\Avion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:08:05.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.SI\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.SI\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:25:26.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Program.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.SI\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\Program.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.SI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:25:29.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\appsettings.json",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.SI\\appsettings.json",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.SI\\appsettings.json",
+              "RelativeToolTip": "MantenimientoDeAviones.SI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T02:02:09.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Estado.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.Model\\Estado.cs",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.Model\\Estado.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.Model\\Estado.cs",
+              "RelativeToolTip": "MantenimientoDeAviones.Model\\Estado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T01:11:18.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MantenimientoDeAviones.DA.csproj",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj",
+              "RelativeToolTip": "MantenimientoDeAviones.DA\\MantenimientoDeAviones.DA.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T01:13:05.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MantenimientoDeAviones.BL.csproj",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj",
+              "RelativeDocumentMoniker": "MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\MantenimientoDeAviones.SI\\MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj",
+              "RelativeToolTip": "MantenimientoDeAviones.BL\\MantenimientoDeAviones.BL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T01:06:42.904Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
